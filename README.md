@@ -10,7 +10,7 @@ Can a computer-use agent navigate a city using the same screen and keyboard as a
 
 <p align="center"><img src="docs/media/demo.webp" alt="Trial 45 at 1× speed. Skydive follows the map through two right turns in CARLA and stops near B." width="100%"></p>
 
-[Download the full drive · MP4 · 9 MB · 2 min 33 sec](https://github.com/SimonTao0831/Skydive-CARLA/raw/refs/heads/main/docs/media/two-right-turns.mp4)
+[Download the full drive · 1080p MP4 · 30 FPS · 52 MB · 2 min 33 sec](https://github.com/SimonTao0831/Skydive-CARLA/raw/refs/heads/main/docs/media/two-right-turns.mp4)
 
 In Trial 45, Skydive followed the map through two right turns in Town10 and stopped within 3 m of the destination. Its closing message reported a brief crossing of the center line and a recovery.
 

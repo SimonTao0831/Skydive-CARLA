@@ -10,7 +10,7 @@
 
 <p align="center"><img src="docs/media/demo.webp" alt="第 45 次实验完整原速录屏。Skydive 在 CARLA 中按地图连续右转两次，在 B 点附近停车。" width="100%"></p>
 
-[下载完整录屏 · MP4 · 9 MB · 2 分 33 秒](https://github.com/SimonTao0831/Skydive-CARLA/raw/refs/heads/main/docs/media/two-right-turns.mp4)
+[下载完整录屏 · 1080p MP4 · 30 FPS · 52 MB · 2 分 33 秒](https://github.com/SimonTao0831/Skydive-CARLA/raw/refs/heads/main/docs/media/two-right-turns.mp4)
 
 在第 45 次实验中，Skydive 根据地图在 Town10 连续两次右转，最终停在距目的地 3 米以内。Skydive 在结束时报告，车辆曾短暂越过道路中心线，随后回到了原车道。
 
