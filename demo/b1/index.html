@@ -1,0 +1,35 @@
+<!doctype html>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>CARLA · Map Drive · Hold V4</title>
+<link rel="stylesheet" href="/style.css">
+<main>
+<header><strong>CARLA <span>/</span> HOLD V4 · Map Drive</strong><span>TOWN 10 &nbsp; · &nbsp; <span id="trial">TRIAL —</span></span><div class="keys" aria-label="Driving controls">
+<span><kbd>W</kbd><kbd>S</kbd> Pedal</span>
+<span><kbd>X</kbd> Coast</span>
+<span><kbd>A</kbd><kbd>D</kbd> Steer</span>
+<span><kbd>R</kbd> Center</span>
+<span><kbd>Space</kbd> Stop</span>
+</div><b id="status">CONNECTING</b><button id="retry">Reconnect</button><button id="restart">Restart trial</button></header>
+<section>
+<div id="front"><canvas tabindex="0"></canvas><small>FRONT · 120°</small><span id="focus"></span>
+</div>
+<div><canvas></canvas><small>FRONT LEFT</small></div>
+<div><canvas></canvas><small>FRONT RIGHT</small></div>
+<div><canvas></canvas><small>REAR LEFT</small></div>
+<div id="rear"><canvas></canvas><small>REAR</small></div>
+<div><canvas></canvas><small>REAR RIGHT</small></div>
+<article aria-label="Dashboard">
+<div class="speed"><strong id="speed">—</strong> km/h</div>
+<div class="pedals">
+<div>Throttle <i><em id="gas"></em></i><b id="gasText">—</b></div>
+<div>Brake <i><em id="brake"></em></i><b id="brakeText">—</b></div>
+</div>
+<div class="wheel"><div>Steer <b id="steerText">—</b></div><i><em id="steer"></em></i></div>
+<footer><b id="target">Parked</b><span id="detail">Tap W to start</span></footer>
+</article>
+<aside aria-label="Map"><canvas id="map" aria-label="Map"></canvas><label>Map</label></aside>
+</section>
+<output hidden></output>
+</main>
+<script type="module" src="/viewer.mjs"></script>

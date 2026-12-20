@@ -1,0 +1,6 @@
+# Demo builds and local recordings (including session credentials)
+/demo/b1/nv.so*
+/demo/*/
+!/demo/b1/
+__pycache__/
+.venv*/
