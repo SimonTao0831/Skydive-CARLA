@@ -8,7 +8,7 @@
 
 ## 实验视频
 
-[观看完整录屏 · 1080p · 2 分 33 秒](docs/media/two-right-turns.mp4)
+[下载完整录屏 · MP4 · 9 MB · 2 分 33 秒](https://github.com/SimonTao0831/Skydive-CARLA/raw/refs/heads/main/docs/media/two-right-turns.mp4)
 
 在第 45 次实验中，Skydive 根据地图在 Town10 连续两次右转，最终停在距目的地 3 米以内。Skydive 在结束时报告，车辆曾短暂越过道路中心线，随后回到了原车道。
 
