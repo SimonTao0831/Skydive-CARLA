@@ -35,6 +35,14 @@ CARLA 1.0 在 Ubuntu 台式机上运行。MacBook 通过 SSH 隧道接收实时�
 
 ## 快速开始
 
+### AI 辅助配置
+
+将以下提示词复制到你常用的 AI 编程助手（如 Codex 或 Claude Code）中。
+
+```text
+Clone https://github.com/SimonTao0831/Skydive-CARLA, read the README, inspect my environment, install the required dependencies, and configure the project for me. Verify the setup and ask me only when additional information or permission is needed.
+```
+
 使用独立的 CARLA 1.0 实例和配套的 Python wheel。将 RPC 端口设为 `2570`，加载 `Town10HD_Opt`，确保场景内没有其他车辆。程序会生成一辆 Tesla Model 3，并在视频传输期间临时缩短第一个路口的红灯时长。
 
 ### 1. 在 Ubuntu 上启动服务

@@ -35,6 +35,14 @@ The diagram shows approximate medians from Trials 41–45. The estimated 70 ms f
 
 ## Quick start
 
+### AI-Assisted Setup
+
+Copy and paste the following prompt into your preferred AI coding agent (e.g., Codex or Claude Code).
+
+```text
+Clone https://github.com/SimonTao0831/Skydive-CARLA, read the README, inspect my environment, install the required dependencies, and configure the project for me. Verify the setup and ask me only when additional information or permission is needed.
+```
+
 Use a dedicated CARLA 1.0 instance with the matching Python wheel. Load `Town10HD_Opt` on RPC port `2570` with no vehicles present. The demo spawns a Tesla Model 3 and temporarily shortens the red phase at the first junction while streaming.
 
 ### 1. Start the server on Ubuntu
